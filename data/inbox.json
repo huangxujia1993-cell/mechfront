@@ -1,38 +1,5 @@
 [
   {
-    "title": "Enumeration-Guided Training of Neural Hamilton-Jacobi Safety Certificates",
-    "url": "https://arxiv.org/abs/2610.27870",
-    "desc": "arXiv:2610.27870v1 Announce Type: new Abstract: Hamilton-Jacobi (HJ) reachability analysis offers formal safety guarantees for control systems, but training accurate neural certificates remains difficult, particularly when unsafe regions are hard to characterize. We propose a verification-guided training framework that addresses this by using probabilistic enumeration of safety constraints to detect forward-invariance violations, i.e., states where the learned certificate incorrectly classifies unsafe behavior. This produces a compact, targeted set of counterexamples that more precisely captur",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
-    "title": "High-Precision RCM Motion for Ophthalmic Robotics via Hierarchical QP Control and Authority-Guided Recovery Planning",
-    "url": "https://arxiv.org/abs/2610.27905",
-    "desc": "arXiv:2610.27905v1 Announce Type: new Abstract: General-purpose manipulators can position ophthalmic instruments under a software Remote Centre of Motion (RCM). However, at some reachable configurations that are nonsingular for the tip task alone, the RCM and tip-tracking objectives conflict and the servo oscillates. We formalise this failure as a constraint-induced task singularity: the RCM-projected tip Jacobian loses rank while the unprojected tip Jacobian stays well conditioned. Thus, the effective tip authority collapses although the target remains reachable. We present a high-precision R",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
-    "title": "What Novice Operators See Changes What the Policy Learns: A User Study of Keypoint Hand Visual Representation for Teleoperated Demonstration",
-    "url": "https://arxiv.org/abs/2610.27907",
-    "desc": "arXiv:2610.27907v1 Announce Type: new Abstract: Imitation learning increasingly relies on novice operators, whose demonstrations fall short of experts' in number and inter-trial consistency. Operators act on what they are shown, yet how the rendering of the robot affects their demonstrations, and the policies trained on them, has not been examined. We study this question with PointHand, a teleoperation interface that renders a multi-fingered robot hand as sparse keypoints at its fingertips and joints, the same keypoints a policy can observe. In a simulated mug-in-box task, 18 novices and 4 exp",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
     "title": "EventSync: Event-Driven Memory Updates for History-Dependent Manipulation",
     "url": "https://arxiv.org/abs/2610.27917",
     "desc": "arXiv:2610.27917v1 Announce Type: new Abstract: History-dependent robotic manipulation requires task context and interaction history, as the current observation alone is insufficient to determine the next action. Hierarchical frameworks use task memory for high-level subgoal reasoning and low-level policies for execution. However, memory updates require accurate completion assessment: similar observations may correspond to different execution phases, and prematurely recording completion can mislead subsequent subgoal reasoning. We present EventSync, a hierarchical framework that coordinates ta",
@@ -21977,5 +21944,38 @@
     "tier": "official",
     "type": "webpage",
     "fetchedAt": "2026-12-04T09:14:06.546Z"
+  },
+  {
+    "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+    "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+    "desc": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
+    "publishedAt": "2026-12-04T17:49:23.000Z",
+    "sourceId": "nvidia_dev",
+    "sourceName": "NVIDIA 技术博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-04T19:50:17.118Z"
+  },
+  {
+    "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+    "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+    "desc": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency. But how do we measure them at...",
+    "publishedAt": "2026-12-04T16:00:00.000Z",
+    "sourceId": "nvidia_dev",
+    "sourceName": "NVIDIA 技术博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-04T19:50:17.118Z"
+  },
+  {
+    "title": "Video Friday: The Robot You’ll Want to Hug",
+    "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+    "desc": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026 : 6–9 December 2026, SANTA CLARA, CA Enjoy today’s videos! Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense, complexity or intimidating appearance of conventional industrial robots. Developed with industrial design consultancy Heirloom, Ardan has ",
+    "publishedAt": "2026-12-04T17:00:01.000Z",
+    "sourceId": "ieee_robotics",
+    "sourceName": "IEEE Spectrum Robotics",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-04T19:50:17.427Z"
   }
 ]
