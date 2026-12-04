@@ -1,126 +1,5 @@
 [
   {
-    "title": "A Head Camera Is (Almost) All You Need: An Electronics-Free UMI Glove Labelled and Observed by One Moving Camera",
-    "url": "https://arxiv.org/abs/2610.27622",
-    "desc": "arXiv:2610.27622v1 Announce Type: new Abstract: Handheld demonstration devices decouple data collection from the robot, but conventional designs burden the hand with a wrist camera, cables and a pose tracker (SLAM, an IMU, a VR controller, or a fixed external camera that the collector's body occludes), and burden the pipeline with as many data streams to timestamp, synchronise and cross-calibrate. We show that a single egocentric camera (USD 122) worn on the collector's head replaces the wrist camera, the pose tracker and their separate streams with one. It reads printed fiducials on an electr",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
-    "title": "Minimum-Time Escape from the Conic Field of View of a Reeds-Shepp Pursuer: Classification and Game Value for a Slower or Equally Fast Evader",
-    "url": "https://arxiv.org/abs/2610.27629",
-    "desc": "arXiv:2610.27629v1 Announce Type: new Abstract: We study minimum-time escape of an omnidirectional evader from the forward conic field of view of a Reeds-Shepp pursuer with minimum turning radius $r$. For speed ratio $\\nu$ and cone half-angle $0&lt;\\alpha&lt;\\pi/2$, we prove a global escape/holding classification: straight reversal holds the whole cone for $\\nu\\le\\sin\\alpha$, escape is confined to a barrier-bounded dart for $\\sin\\alpha&lt;\\nu\\le1$, and escape is possible from every state for $\\nu&gt;1$. For the slower or equally fast evader, $\\sin\\alpha&lt;\\nu\\le1$, we construct the solution w",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
-    "title": "PLaCA: Learning Patch-Level Future Latent Change for Action Generation",
-    "url": "https://arxiv.org/abs/2610.27657",
-    "desc": "arXiv:2610.27657v1 Announce Type: new Abstract: Vision-Language-Action (VLA) models generate robot actions from visual observations and language instructions, but effective manipulation also requires anticipating how the environment will change. Existing world-action models explore future image prediction and latent dynamics modeling. However, generating complete future images can be computationally expensive, while highly compressed latent representations may obscure local changes. To address these challenges, we propose PLaCA, a world-to-action framework built around future latent change. PL",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
-    "title": "CovNav: Conformal Prediction-Guided Adaptive Inference for Object Goal Navigation",
-    "url": "https://arxiv.org/abs/2610.27677",
-    "desc": "arXiv:2610.27677v1 Announce Type: new Abstract: In object goal navigation (ObjectNav), an embodied agent must find a target object (e.g., \"find a bed\") in a previously unseen environment, relying on spatial commonsense such as object co-occurrence. Large Language Models (LLMs) encode this commonsense, but deploying them on robots exposes a trade-off between reasoning quality and efficiency: cloud-based models incur latency and privacy risks, whereas small on-device LLMs are fast but prone to hallucinated spatial judgments. Hybrid reasoning LLMs offer both a fast non-thinking mode and a slow th",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
-    "title": "Adaptive Traversal Tubes for Posture-Aware Navigation of Bipedal Humanoids",
-    "url": "https://arxiv.org/abs/2610.27688",
-    "desc": "arXiv:2610.27688v1 Announce Type: new Abstract: Bipedal humanoids can change their effective footprint by adjusting body yaw, enabling both narrow-passage traversal and socially aware yielding. This paper presents a posture-aware navigation framework centered on \\emph{Adaptive Traversal Tubes} (ATT), \\emph{Interval Velocity--Heading} (IVH) control, and a sidestep-enhanced AMP locomotion prior. ATT represents a behavior-feasible corridor width field along a reference path, unifying geometric clearance and social comfort into a continuous signal. IVH maps this width to a continuous frontal-to-si",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
-    "title": "Prescribed Performance Guided Safe Reinforcement Learning for Roundabout Navigation of Autonomous Vehicles",
-    "url": "https://arxiv.org/abs/2610.27732",
-    "desc": "arXiv:2610.27732v1 Announce Type: new Abstract: Connected and Autonomous Vehicles (CAVs) face significant challenges in roundabout navigation due to dense traffic interactions and unpredictable agent behaviors, necessitating high levels of adaptability and safety. While the combination of Reinforcement Learning (RL) and Model Predictive Control (MPC) offers a promising approach, existing frameworks suffer from a structural mismatch where pointwise RL decisions fail to align with MPC's trajectory level optimization, and often lack rigorous safety guarantees. This work proposes RLTrajGen-PPMPC-C",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
-    "title": "AWLS: Advantage-Weighted Latent Steering for One-Step Generative Robotic Manipulation Policies",
-    "url": "https://arxiv.org/abs/2610.27736",
-    "desc": "arXiv:2610.27736v1 Announce Type: new Abstract: Human-collected real-world robotic manipulation demonstrations often contain mixed-quality trajectories, including hesitant, indirect, or inefficient action segments. While diffusion- and flow-based policies can model such multimodal data, standard behavior cloning (BC) assigns equal likelihood to all demonstrated actions and may therefore reproduce suboptimal modes. Offline RL value estimates offer a natural signal for biasing policies toward higher-value behavioral modes, but directly fine-tuning the generative policy or using critic gradients ",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
-    "title": "Multi-View Latent Action Pretraining for Cross-Embodiment Robot Learning from Videos",
-    "url": "https://arxiv.org/abs/2610.27794",
-    "desc": "arXiv:2610.27794v1 Announce Type: new Abstract: Action-free videos are an appealing substitute for costly teleoperated data. Latent action models (LAMs) turn videos into a supervision signal by inferring abstract actions between frames. Existing LAMs observe a single camera view, which resolves 6D robot actions only ambiguously missing out-of-plane movements and potential occlusions. We propose a LAM that ingests synchronized multi-camera views using cross-attention to resolve depth and occlusions before compressing them into latent actions. The latent actions are fed into a policy in which a ",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
-    "title": "Agentic discovery of interpretable car-following laws from multi-source trajectory data",
-    "url": "https://arxiv.org/abs/2610.27836",
-    "desc": "arXiv:2610.27836v1 Announce Type: new Abstract: Car-following (CF) models is a fundamental component of microscopic traffic simulation and underpin the analysis of collective traffic dynamics, while its modeling becomes more challenging due to diverse human driving behaviors and the increasing presence of automated vehicle. Analytical CF models offer interpretable representations of longitudinal vehicle interactions, but their prescribed functional structures may limit the representation of heterogeneous driving behavior. This study proposes an agent-centered, physics-aware framework for the e",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
-    "title": "RoboCasa-Shift: Stage-Aware Robustness Evaluation of Vision-Language-Action Policies in Long-Horizon Household Manipulation",
-    "url": "https://arxiv.org/abs/2610.27861",
-    "desc": "arXiv:2610.27861v1 Announce Type: new Abstract: Vision-language-action (VLA) robustness is commonly summarized by aggregate task success, which obscures how individual executions change under distribution shifts and where failures emerge in long-horizon tasks. We introduce \\textbf{RoboCasa-Shift}, a diagnostic robustness benchmark built on RoboCasa365 that combines controlled single-factor shifts, matched clean-perturbed rollouts in which each pair shares the same underlying settings and differs only in the target shift, and simulator-grounded stage-aware diagnostics. We evaluate GR00T N1.5 on",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
-    "title": "Frontier LLMs Enter the World of Robotics: A Cross-Model Evaluation on RoboColiseum",
-    "url": "https://arxiv.org/abs/2610.27865",
-    "desc": "arXiv:2610.27865v1 Announce Type: new Abstract: Recent studies have explored the potential of multimodal large language models for robot control, yet the models' embodied capabilities remain insufficiently characterized across models, tasks, and execution settings. We conduct a multidimensional comparative evaluation on RoboColiseum across four tracks: Instruction Following, Spatial Reasoning, General Manipulation, and Robustness. We implement Agent2Act, a control harness that integrates GPT-6 Astra, GPT-6.1 Sol, Claude Opus 5.5, and Gemini 4 Argon into the evaluation environment through share",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
     "title": "Enumeration-Guided Training of Neural Hamilton-Jacobi Safety Certificates",
     "url": "https://arxiv.org/abs/2610.27870",
     "desc": "arXiv:2610.27870v1 Announce Type: new Abstract: Hamilton-Jacobi (HJ) reachability analysis offers formal safety guarantees for control systems, but training accurate neural certificates remains difficult, particularly when unsafe regions are hard to characterize. We propose a verification-guided training framework that addresses this by using probabilistic enumeration of safety constraints to detect forward-invariance violations, i.e., states where the learned certificate incorrectly classifies unsafe behavior. This produces a compact, targeted set of counterexamples that more precisely captur",
@@ -21979,5 +21858,124 @@
     "tier": "media",
     "type": "rss",
     "fetchedAt": "2026-12-03T13:41:48.350Z"
+  },
+  {
+    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+    "desc": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, [&#8230;]",
+    "publishedAt": "2026-12-03T23:53:06.000Z",
+    "sourceId": "nvidia_blog",
+    "sourceName": "NVIDIA 官方博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-04T09:14:03.317Z"
+  },
+  {
+    "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+    "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+    "desc": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is [&#8230;]",
+    "publishedAt": "2026-12-03T23:41:53.000Z",
+    "sourceId": "nvidia_blog",
+    "sourceName": "NVIDIA 官方博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-04T09:14:03.317Z"
+  },
+  {
+    "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+    "desc": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, [&#8230;]",
+    "publishedAt": "2026-12-03T17:43:50.000Z",
+    "sourceId": "nvidia_blog",
+    "sourceName": "NVIDIA 官方博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-04T09:14:03.317Z"
+  },
+  {
+    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+    "desc": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences [&#8230;]",
+    "publishedAt": "2026-12-03T16:00:33.000Z",
+    "sourceId": "nvidia_blog",
+    "sourceName": "NVIDIA 官方博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-04T09:14:03.317Z"
+  },
+  {
+    "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+    "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+    "desc": "NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate on it as a whole, and store the result....",
+    "publishedAt": "2026-12-03T18:00:00.000Z",
+    "sourceId": "nvidia_dev",
+    "sourceName": "NVIDIA 技术博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-04T09:14:03.487Z"
+  },
+  {
+    "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+    "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+    "desc": "Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most...",
+    "publishedAt": "2026-12-03T17:56:44.000Z",
+    "sourceId": "nvidia_dev",
+    "sourceName": "NVIDIA 技术博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-04T09:14:03.487Z"
+  },
+  {
+    "title": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+    "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+    "desc": "As robots take on more varied tasks in complex environments, reasoning models become increasingly important for guiding their mobility using task intent and...",
+    "publishedAt": "2026-12-03T15:00:00.000Z",
+    "sourceId": "nvidia_dev",
+    "sourceName": "NVIDIA 技术博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-04T09:14:03.487Z"
+  },
+  {
+    "title": "U.S. Air Force to test Agility&#8217;s Digit humanoid in aircraft inspections",
+    "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+    "desc": "Agility's Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing platforms. The post U.S. Air Force to test Agility&#8217;s Digit humanoid in aircraft inspections appeared first on The Robot Report .",
+    "publishedAt": "2026-12-03T22:58:50.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-04T09:14:03.732Z"
+  },
+  {
+    "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
+    "url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
+    "desc": "The Darsi Ultra addresses the higher AI computing and multi-camera processing requirements of real-time AI vision applications. The post e-con Systems launches the Darsi Ultra edge AI compute platform appeared first on The Robot Report .",
+    "publishedAt": "2026-12-03T20:12:30.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-04T09:14:03.732Z"
+  },
+  {
+    "title": "Dassault Systèmes’ “Almost Right Is Wrong” Campaign Shows Why Industrial AI Must Be Based on Science",
+    "url": "https://www.3ds.com/newsroom/media-alerts/dassault-systemes-almost-right-wrong-campaign-shows-why-industrial-ai-must-be-based-science",
+    "publishedAt": null,
+    "sourceId": "3ds_newsroom",
+    "sourceName": "达索系统新闻室",
+    "tier": "official",
+    "type": "webpage",
+    "fetchedAt": "2026-12-04T09:14:06.546Z"
+  },
+  {
+    "title": "At Adopt AI, Dassault Systèmes Showcases AI for Industry Grounded in Science",
+    "url": "https://www.3ds.com/newsroom/media-alerts/adopt-ai-dassault-systemes-showcases-ai-industry-grounded-science",
+    "publishedAt": null,
+    "sourceId": "3ds_newsroom",
+    "sourceName": "达索系统新闻室",
+    "tier": "official",
+    "type": "webpage",
+    "fetchedAt": "2026-12-04T09:14:06.546Z"
   }
 ]
