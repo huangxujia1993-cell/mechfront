@@ -1,16 +1,5 @@
 [
   {
-    "title": "LocoPilot: Single-Operator Bilateral Teleoperation for Loco-Manipulation Policy Learning",
-    "url": "https://arxiv.org/abs/2610.27998",
-    "desc": "arXiv:2610.27998v1 Announce Type: new Abstract: Learning loco-manipulation policies requires demonstrations that capture coordinated base and arm motion on the target embodiment. Robot-free interfaces allow demonstrations to be collected independently of the target robot, increasing flexibility but without directly capturing platform-specific commands, proprioception, and body-mounted observations. On-robot teleoperation allows to capture these signals directly, but requires an interface capable of commanding the complete system concurrently. This paper presents LocoPilot, a single-operator bi",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
     "title": "Knowing When to Stop Thinking: A Dissection of Expected Free Energy as a Test-Time Compute Controller for Latent World-Model Planning",
     "url": "https://arxiv.org/abs/2610.28011",
     "desc": "arXiv:2610.28011v1 Announce Type: new Abstract: A planner using a learned world model can improve its predicted outcome while choosing a worse action. We study when expected free energy (EFE) can help decide how much computation to spend on a plan. An EFE-inspired objective combines goal distance with disagreement among stochastic predictions. We test candidate scoring, stopping, and online predictor updates separately. Stopping when elite cost stalls reduces refinement on tasks whose success plateaus with depth, with mean success close to fixed-depth references. At the larger tested weights, ",
@@ -21977,5 +21966,16 @@
     "tier": "media",
     "type": "rss",
     "fetchedAt": "2026-12-05T04:37:20.540Z"
+  },
+  {
+    "title": "How to choose the right perception for mobile robots",
+    "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+    "desc": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots. The post How to choose the right perception for mobile robots appeared first on The Robot Report .",
+    "publishedAt": "2026-12-05T16:01:05.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-05T23:23:54.307Z"
   }
 ]
