@@ -1,27 +1,5 @@
 [
   {
-    "title": "EventSync: Event-Driven Memory Updates for History-Dependent Manipulation",
-    "url": "https://arxiv.org/abs/2610.27917",
-    "desc": "arXiv:2610.27917v1 Announce Type: new Abstract: History-dependent robotic manipulation requires task context and interaction history, as the current observation alone is insufficient to determine the next action. Hierarchical frameworks use task memory for high-level subgoal reasoning and low-level policies for execution. However, memory updates require accurate completion assessment: similar observations may correspond to different execution phases, and prematurely recording completion can mislead subsequent subgoal reasoning. We present EventSync, a hierarchical framework that coordinates ta",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
-    "title": "Learning Tactile-Aware Hand Representations from Human Hand-Object Interaction Data",
-    "url": "https://arxiv.org/abs/2610.27995",
-    "desc": "arXiv:2610.27995v1 Announce Type: new Abstract: Tactile representation learning for dexterous manipulation often requires substantial robot-side data collection, limiting its scalability across different hands and sensors. We explore whether large-scale human hand-object interaction (HOI) data can provide a useful prior for robotic tactile learning. To this end, we propose HuTact, a framework that pretrains tactile-aware hand representations from human HOI data without requiring real tactile signals during pretraining. HuTact transfers the interaction structure learned from human hand motions ",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
     "title": "LocoPilot: Single-Operator Bilateral Teleoperation for Loco-Manipulation Policy Learning",
     "url": "https://arxiv.org/abs/2610.27998",
     "desc": "arXiv:2610.27998v1 Announce Type: new Abstract: Learning loco-manipulation policies requires demonstrations that capture coordinated base and arm motion on the target embodiment. Robot-free interfaces allow demonstrations to be collected independently of the target robot, increasing flexibility but without directly capturing platform-specific commands, proprioception, and body-mounted observations. On-robot teleoperation allows to capture these signals directly, but requires an interface capable of commanding the complete system concurrently. This paper presents LocoPilot, a single-operator bi",
@@ -21977,5 +21955,27 @@
     "tier": "media",
     "type": "rss",
     "fetchedAt": "2026-12-04T19:50:17.427Z"
+  },
+  {
+    "title": "Put the right intelligence in the right place",
+    "url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+    "desc": "This week's guest, Nagesh Puppala, is GM of Physical AI &#038; Robotics at Intel Corporation, where he leads strategy and execution. The post Put the right intelligence in the right place appeared first on The Robot Report .",
+    "publishedAt": "2026-12-04T23:33:53.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-05T04:37:20.540Z"
+  },
+  {
+    "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+    "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+    "desc": "UR customers can use Inbolt's technology for tasks ranging from screwdriving and machine tending to rack loading and depalletizing. The post Inbolt 3D vision runs on Universal Robots’ Gen 7 controller appeared first on The Robot Report .",
+    "publishedAt": "2026-12-04T19:25:21.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-05T04:37:20.540Z"
   }
 ]
