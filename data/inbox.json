@@ -1,27 +1,5 @@
 [
   {
-    "title": "Knowing When to Stop Thinking: A Dissection of Expected Free Energy as a Test-Time Compute Controller for Latent World-Model Planning",
-    "url": "https://arxiv.org/abs/2610.28011",
-    "desc": "arXiv:2610.28011v1 Announce Type: new Abstract: A planner using a learned world model can improve its predicted outcome while choosing a worse action. We study when expected free energy (EFE) can help decide how much computation to spend on a plan. An EFE-inspired objective combines goal distance with disagreement among stochastic predictions. We test candidate scoring, stopping, and online predictor updates separately. Stopping when elite cost stalls reduces refinement on tasks whose success plateaus with depth, with mean success close to fixed-depth references. At the larger tested weights, ",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
-    "title": "PACT-VLA: Speculative Action-Chunk Verification with Pre-Commit Observations",
-    "url": "https://arxiv.org/abs/2610.28019",
-    "desc": "arXiv:2610.28019v1 Announce Type: new Abstract: Vision-language-action (VLA) policies are commonly deployed with asynchronous inference in real-world settings, where the next action chunk is generated while the robot is still executing the previous one. By the time the new chunk is committed, the robot and scene have changed, so the chunk is conditioned on a stale observation and task success drops sharply as this inference delay grows. Generating multiple candidate chunks could let newer observations inform the final choice, but existing multi-candidate methods either rank candidates with the",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
     "title": "Temporal Difference Learning of Probabilistic Reach-Avoid Value Functions",
     "url": "https://arxiv.org/abs/2610.28106",
     "desc": "arXiv:2610.28106v1 Announce Type: new Abstract: Reach-avoid sets, defining the states from which a task can be completed while avoiding unsafe regions, are fundamental tools for deploying robots in environments subject to disturbances and uncertainty, as well as for runtime task-feasibility monitoring, allowing prediction of whether a state is safe and will lead to successful task completion. Classical Hamilton-Jacobi Reachability (HJR) and its recent neural extensions (e.g., Lipschitz Continuous Reachability Learning, DeepReach) treat disturbances adversarially, computing the reach-avoid set ",
@@ -21977,5 +21955,27 @@
     "tier": "media",
     "type": "rss",
     "fetchedAt": "2026-12-05T23:23:54.307Z"
+  },
+  {
+    "title": "The Ups and Downs of Robot Sounds",
+    "url": "https://spectrum.ieee.org/robot-sounds",
+    "desc": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits , which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University. Adorable Industrial Robots Tic-tac-protip: always sta",
+    "publishedAt": "2026-12-05T14:00:01.000Z",
+    "sourceId": "ieee_robotics",
+    "sourceName": "IEEE Spectrum Robotics",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-07T17:25:27.161Z"
+  },
+  {
+    "title": "LExUS: LiDAR Outlier Exposure for 3D Unknown Segmentation in Autonomous Driving",
+    "url": "https://arxiv.org/abs/2612.07716v1",
+    "desc": "LiDAR panoptic segmentation for driving scenes is challenged by the presence of instances of unknown classes. We introduce LExUS, a complete pipeline for Outlier Exposure (OE) that is designed to leverage auxiliary outliers provided as sparse point clouds drawn from real or CAD-generated synthetic data. The outliers are augmented preserving plausible point density and injected into the scene via an occupancy map to avoid collisions with scene objects. A scene-based intensity assignment ensures consistent reflectivity, preventing obvious learning shortcuts. The mixed samples are then used to fi",
+    "publishedAt": "2026-12-04T15:59:31.000Z",
+    "sourceId": "arxiv_text2cad",
+    "sourceName": "arXiv 关键词订阅：text-to-CAD / CAD 生成",
+    "tier": "community",
+    "type": "json",
+    "fetchedAt": "2026-12-07T17:25:28.311Z"
   }
 ]
