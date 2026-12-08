@@ -1,49 +1,5 @@
 [
   {
-    "title": "Temporal Difference Learning of Probabilistic Reach-Avoid Value Functions",
-    "url": "https://arxiv.org/abs/2610.28106",
-    "desc": "arXiv:2610.28106v1 Announce Type: new Abstract: Reach-avoid sets, defining the states from which a task can be completed while avoiding unsafe regions, are fundamental tools for deploying robots in environments subject to disturbances and uncertainty, as well as for runtime task-feasibility monitoring, allowing prediction of whether a state is safe and will lead to successful task completion. Classical Hamilton-Jacobi Reachability (HJR) and its recent neural extensions (e.g., Lipschitz Continuous Reachability Learning, DeepReach) treat disturbances adversarially, computing the reach-avoid set ",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
-    "title": "FIT-MAC: A Closed-Loop Multi-Agent Framework for Robust Vision-Language-Action Models",
-    "url": "https://arxiv.org/abs/2610.28109",
-    "desc": "arXiv:2610.28109v1 Announce Type: new Abstract: Vision-language-action (VLA) models have achieved strong performance on standard robotic manipulation benchmarks. However, their reliability can degrade substantially when task conditions deviate from the nominal setting. Perturbations in object positions and task instructions may lead to complete task failure. Existing VLA policies generally lack an explicit runtime mechanism for distinguishing these failure modes and selecting an appropriate recovery strategy. To systematically mitigate this issue, we propose FIT-MAC, a failure-aware, closed-lo",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
-    "title": "De-Diffusing WAMs: Action-Sufficient Direct Prediction for Robot Control",
-    "url": "https://arxiv.org/abs/2610.28122",
-    "desc": "arXiv:2610.28122v1 Announce Type: new Abstract: Cascade world-action models (WAMs) use predicted visual futures to condition robot actions, but inherit costly iterative inference from diffusion-pretrained experts. We ask what a single-step predicted future must preserve to support accurate single-step action prediction. In the evaluated WAM, resampling video noise has little effect on downstream actions, yet naively truncating both streams to one step substantially reduces task success. Video-space supervision only partially closes this gap, and a local sensitivity analysis shows that vision p",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
-    "title": "Design and implementation of thermal control strategy for micro-size lunar exploration rover hakuto",
-    "url": "https://arxiv.org/abs/2610.28127",
-    "desc": "arXiv:2610.28127v1 Announce Type: new Abstract: The research focuses on the thermal interface design of the HAKUTO Rover Flight Model (FM) and its evaluation using the final thermal vacuum experiment. Initially, an analytical thermal model was developed, dividing the rover into six distinct radiating surfaces. The surface temperature of the rover was then determined based on its orientation relative to the solar radiative flux, as well as other thermal factors such as lunar radiation, solar albedo, and conduction from the lunar regolith. By considering the impact of these heat sources, suitabl",
-    "publishedAt": "2026-10-21T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-21T10:27:03.859Z"
-  },
-  {
     "title": "From Predictive Geometry to Action: Learning Complementary Predictive Representations for Embodied Manipulation",
     "url": "https://arxiv.org/abs/2610.28164",
     "desc": "arXiv:2610.28164v1 Announce Type: new Abstract: Effective manipulation requires a policy to capture not only about the current scene geometry, but also about how that geometry will evolve under interaction. Existing approaches either augment policies with geometric information from current observations or introduce future prediction as auxiliary supervision, leaving open how predictive geometry should be represented for action generation. Therefore, we propose a two-stage framework, which learns complementary predictive representations from multi-view video clips. During pretraining, a frozen ",
@@ -21977,5 +21933,49 @@
     "tier": "community",
     "type": "json",
     "fetchedAt": "2026-12-07T17:25:28.311Z"
+  },
+  {
+    "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+    "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+    "desc": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But [&#8230;]",
+    "publishedAt": "2026-12-07T23:05:46.000Z",
+    "sourceId": "nvidia_blog",
+    "sourceName": "NVIDIA 官方博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-08T05:45:27.230Z"
+  },
+  {
+    "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+    "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+    "desc": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [&#8230;]",
+    "publishedAt": "2026-12-07T22:09:17.000Z",
+    "sourceId": "nvidia_blog",
+    "sourceName": "NVIDIA 官方博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-08T05:45:27.230Z"
+  },
+  {
+    "title": "AMD acquires robotics simulation developer Robotec.ai",
+    "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+    "desc": "The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion. The post AMD acquires robotics simulation developer Robotec.ai appeared first on The Robot Report .",
+    "publishedAt": "2026-12-07T22:08:42.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-08T05:45:27.513Z"
+  },
+  {
+    "title": "Inside Motional’s road to driverless robotaxis with Uber",
+    "url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+    "desc": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers. The post Inside Motional’s road to driverless robotaxis with Uber appeared first on The Robot Report .",
+    "publishedAt": "2026-12-07T18:53:47.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-08T05:45:27.513Z"
   }
 ]
