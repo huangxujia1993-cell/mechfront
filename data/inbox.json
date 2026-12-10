@@ -1,49 +1,5 @@
 [
   {
-    "title": "VISTA: Active Exploration for Self-Improvement in Embodied Agents",
-    "url": "https://arxiv.org/abs/2610.35051",
-    "desc": "arXiv:2610.35051v1 Announce Type: new Abstract: Agentic embodied intelligence plays a foundational role in open-ended, dynamic physical environments. Rather than treating policy learning as an end-to-end mapping from instructions to actions, recent studies reveal that embodied systems depend not only on pre-trained foundation models, but also on harness. Prior approaches largely treat rollouts as static logs for post-hoc reflection, producing harness updates without autonomously testing and refining them through subsequent embodied interaction. To address this challenge, we propose VISTA, a me",
-    "publishedAt": "2026-10-27T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-27T10:47:18.199Z"
-  },
-  {
-    "title": "3D-Force Estimation for Dual-arm Manipulation of Deformable Linear Objects via Factor Graphs",
-    "url": "https://arxiv.org/abs/2610.35058",
-    "desc": "arXiv:2610.35058v1 Announce Type: new Abstract: Estimating forces acting on Deformable Linear Objects (DLOs) is challenging due to their underactuated nature. However, reliable contact estimation is crucial to precisely control them and enable safe manipulation tasks. Differently from the various approaches presented in the literature, this work adopts a probabilistic formulation where the DLO state and sensor data are related through conditional distributions. In particular, factor graphs are used to determine the magnitude, direction, and location of a 3D force acting on a DLO, while simulta",
-    "publishedAt": "2026-10-27T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-27T10:47:18.199Z"
-  },
-  {
-    "title": "PushAround: Collaborative Path Clearing via Physics-Informed Hybrid Search",
-    "url": "https://arxiv.org/abs/2610.35062",
-    "desc": "arXiv:2610.35062v1 Announce Type: new Abstract: Large vehicles in cluttered environments are often blocked by movable obstacles, motivating mobile robot teams to clear traversable corridors. Navigation Among Movable Obstacles (NAMO) approaches often abstract obstacle displacements while neglecting robot dimensions, obstacle mass, contact geometry and forces, yielding physically infeasible plans. PushAround is a physics-informed hybrid search that couples geometric connectivity reasoning with short-horizon simulation to construct executable clearing plans. Repeated W-clearance connectivity grap",
-    "publishedAt": "2026-10-27T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-27T10:47:18.199Z"
-  },
-  {
-    "title": "Zero-HLM: Generalizable Humanoid Loco-Manipulation without Real Robot Data",
-    "url": "https://arxiv.org/abs/2610.35075",
-    "desc": "arXiv:2610.35075v1 Announce Type: new Abstract: Learning generalizable humanoid loco-manipulation remains bottlenecked by costly real-world demonstrations. Simulation provides a scalable alternative, but requires visually faithful, physics-ready scenes and executable whole-body motions. We present Zero-HLM, a real-to-sim-to-real framework that transforms smartphone captures and simulated source demonstrations into scalable training data for humanoid loco-manipulation. Gaussian-guided agentic real-to-sim reconstruction aligns visual and physical scenes; motion-environment co-adaptation uses rol",
-    "publishedAt": "2026-10-27T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-27T10:47:18.199Z"
-  },
-  {
     "title": "The Language of Deformation: Semantic Failure Analysis as a Prerequisite for Dexterous Manipulation of Deformable Objects",
     "url": "https://arxiv.org/abs/2610.35103",
     "desc": "arXiv:2610.35103v1 Announce Type: new Abstract: Dexterous manipulation of rigid objects has reached a level of maturity where grasp stability, control, and planning strategies are successfully applied in industry and logistics. In contrast, manipulating deformable objects (cables, plastic pieces, cloth) remains far more challenging, as rigid-object methods do not account for their additional complexity. This paper identifies semantic failure analysis as a key step toward mature deformable-object manipulation and supports this claim with proof-of-concept experiments. Unlike rigid-object manipul",
@@ -21979,5 +21935,48 @@
     "tier": "media",
     "type": "rss",
     "fetchedAt": "2026-12-10T01:39:14.882Z"
+  },
+  {
+    "title": "Develop NVIDIA OptiX Applications Faster with MockOptix",
+    "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+    "desc": "AI coding agents can quickly refactor your NVIDIA OptiX application or add a new feature. A change to an API call or the contents of a complex structure can...",
+    "publishedAt": "2026-12-10T17:00:00.000Z",
+    "sourceId": "nvidia_dev",
+    "sourceName": "NVIDIA 技术博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-10T21:11:35.458Z"
+  },
+  {
+    "title": "How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE",
+    "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/",
+    "desc": "Safety validation of autonomous vehicles (AVs) requires coverage of a wide range of driving scenarios, including rare, high-risk interactions. The volume of...",
+    "publishedAt": "2026-12-10T17:00:00.000Z",
+    "sourceId": "nvidia_dev",
+    "sourceName": "NVIDIA 技术博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-10T21:11:35.458Z"
+  },
+  {
+    "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+    "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+    "desc": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu. The post Teradyne Robotics sues China’s Dobot over cobot patents appeared first on The Robot Report .",
+    "publishedAt": "2026-12-10T16:27:27.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-10T21:11:35.534Z"
+  },
+  {
+    "title": "Synopsys Announces Next-Generation TCAD Platform to Advance Semiconductor R&D and Manufacturing",
+    "url": "https://news.synopsys.com/2026-12-10-Synopsys-Announces-Next-Generation-TCAD-Platform-to-Advance-Semiconductor-R-D-and-Manufacturing",
+    "publishedAt": null,
+    "sourceId": "synopsys_news",
+    "sourceName": "Synopsys（Ansys）新闻室",
+    "tier": "official",
+    "type": "webpage",
+    "fetchedAt": "2026-12-10T21:11:38.836Z"
   }
 ]
