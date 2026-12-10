@@ -1,49 +1,5 @@
 [
   {
-    "title": "Quantile-Based Command-Reserve MPC for Current-Command Gimbal Pointing",
-    "url": "https://arxiv.org/abs/2610.34913",
-    "desc": "arXiv:2610.34913v1 Announce Type: new Abstract: This paper studies the constrained line-of-sight pointing control problem of a two-axis current-command gimbal subjected to mismatched mechanical disturbances. Friction, torque ripple, current-response lag, model mismatch, and limited drive commands make accurate pointing more challenging yet interesting. A quantile disturbance predictor is proposed to compensate predictable acceleration residuals and describe their remaining uncertainty, with the aid of learning median and outer quantiles from state, command, and reference histories. A tube-insp",
-    "publishedAt": "2026-10-27T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-27T10:47:18.199Z"
-  },
-  {
-    "title": "Learning Direct Control from Optimization for Dynamic Target Tracking",
-    "url": "https://arxiv.org/abs/2610.34929",
-    "desc": "arXiv:2610.34929v1 Announce Type: new Abstract: Dynamic target tracking requires a mobile robot to maintain target visibility while navigating obstacles with smooth, feasible controls. Online trajectory optimization explicitly encodes these objectives but requires repeated numerical solving, whereas waypoint-based neural policies separate geometric prediction from control execution. We introduce LECO, a framework that transfers tracking optimization into offline learning of a direct-control policy. LECO predicts control sequences and maps them to trajectories through a differentiable kinematic",
-    "publishedAt": "2026-10-27T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-27T10:47:18.199Z"
-  },
-  {
-    "title": "JevVLA: Jev-Inspired Energy-Based Adaptation for Vision-Language-Action Policies",
-    "url": "https://arxiv.org/abs/2610.35010",
-    "desc": "arXiv:2610.35010v1 Announce Type: new Abstract: Vision-language-action (VLA) policies can select among discrete candidates for pick-and-place manipulation or generate continuous action chunks for motion control. Improving both forms of decision making through a common mechanism while retaining the capabilities of a pretrained policy is an important adaptation problem. Inspired by Jev's structured, probabilistic decision interface, we propose JevVLA, a lightweight energy-based adaptation framework for VLA policies. JevVLA instantiates this inspiration by modeling the relative quality of action ",
-    "publishedAt": "2026-10-27T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-27T10:47:18.199Z"
-  },
-  {
-    "title": "Context-dependent Runtime Construction of Safe Regions of Attraction from Design-Time Identification for Multi-Candidate Simplex Architectures",
-    "url": "https://arxiv.org/abs/2610.35040",
-    "desc": "arXiv:2610.35040v1 Announce Type: new Abstract: Deploying safety-critical cyber-physical systems requires control strategies that reconcile high performance and adaptability with rigorous safety guarantees. Classical control strategies offer stability proofs but are conservative, while advanced optimization- and learning-based controllers achieve high performance but lack formal verification. Runtime Assurance (RTA) architectures bridge this gap by introducing their own (dis-)advantages. Safety filters use online optimization and introduce chattering, while Simplex permissiveness is bounded by",
-    "publishedAt": "2026-10-27T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-27T10:47:18.199Z"
-  },
-  {
     "title": "VISTA: Active Exploration for Self-Improvement in Embodied Agents",
     "url": "https://arxiv.org/abs/2610.35051",
     "desc": "arXiv:2610.35051v1 Announce Type: new Abstract: Agentic embodied intelligence plays a foundational role in open-ended, dynamic physical environments. Rather than treating policy learning as an end-to-end mapping from instructions to actions, recent studies reveal that embodied systems depend not only on pre-trained foundation models, but also on harness. Prior approaches largely treat rollouts as static logs for post-hoc reflection, producing harness updates without autonomously testing and refining them through subsequent embodied interaction. To address this challenge, we propose VISTA, a me",
@@ -21979,5 +21935,49 @@
     "tier": "community",
     "type": "rss",
     "fetchedAt": "2026-12-09T07:48:41.816Z"
+  },
+  {
+    "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+    "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+    "desc": "The NVIDIA Collective Communication Library (NCCL) implements multi-GPU and multi-node communication primitives optimized for NVIDIA GPUs and networking. When...",
+    "publishedAt": "2026-12-09T18:09:51.000Z",
+    "sourceId": "nvidia_dev",
+    "sourceName": "NVIDIA 技术博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-10T01:39:14.710Z"
+  },
+  {
+    "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
+    "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+    "desc": "ARLOG launched an AI-vision robotic piece-picking system that turns AutoStore ports into continuous automated stations for varied warehouse goods. The post ARLOG turns AutoStore ports into 24/7 automated picking stations appeared first on The Robot Report .",
+    "publishedAt": "2026-12-09T23:29:14.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-10T01:39:14.882Z"
+  },
+  {
+    "title": "Inside Neuralink’s brain-controlled robot arm",
+    "url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
+    "desc": "Over the Thanksgiving season, Neuralink users were able to use the company's technology to independently control robotic arms. The post Inside Neuralink’s brain-controlled robot arm appeared first on The Robot Report .",
+    "publishedAt": "2026-12-09T19:41:35.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-10T01:39:14.882Z"
+  },
+  {
+    "title": "A surgeon’s take on J&#038;J’s Monarch robot for kidney stones",
+    "url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
+    "desc": "“It was just unbelievably exciting. The patient not only did well but was discharged very quickly and was stone free.\" The post A surgeon’s take on J&#038;J’s Monarch robot for kidney stones appeared first on The Robot Report .",
+    "publishedAt": "2026-12-09T15:40:38.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-10T01:39:14.882Z"
   }
 ]
