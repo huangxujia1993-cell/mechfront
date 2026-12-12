@@ -1,38 +1,5 @@
 [
   {
-    "title": "A Singularity Avoiding Track Model for Race Car Optimization",
-    "url": "https://arxiv.org/abs/2610.36430",
-    "desc": "arXiv:2610.36430v1 Announce Type: new Abstract: A track fitting pipeline is presented that converts a measured racetrack point cloud into a closed, $C^4$ differentiable, three-dimensional surface model suitable for high-fidelity Modelica race-car optimization. The surface is a Monge patch, parametrised by a curvilinear arc-length coordinate measured along the minimum-curvature line (MCL) and a signed lateral offset, with a height polynomial of user-selectable degree capturing the cross-sectional elevation profile. The choice of MCL as the reference line is deliberate since anchoring the same s",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-28T11:29:32.048Z"
-  },
-  {
-    "title": "Ground Sample Distance Constrained k-Coverage Viewpoint Planning via Set Multi-Cover Formulation",
-    "url": "https://arxiv.org/abs/2610.36450",
-    "desc": "arXiv:2610.36450v1 Announce Type: new Abstract: Drone-based 3D reconstruction and inspection require viewpoints that satisfy image-quality constraints while observing each surface region multiple times, which overlap-based planning heuristics do not guarantee. We study ground sample distance (GSD)-constrained $k$-coverage viewpoint selection for structures represented by surface voxels. Candidate viewpoints are generated along outward surface directions, screened with distance, viewing-angle, field-of-view, and occlusion tests, and augmented for voxels with insufficient visibility. Selection i",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-28T11:29:32.048Z"
-  },
-  {
-    "title": "Whole-Body Humanoid Control via Stochastic Motion Tokenization",
-    "url": "https://arxiv.org/abs/2610.36452",
-    "desc": "arXiv:2610.36452v1 Announce Type: new Abstract: While velocity-commanded RL policies are effective for controlling quadrupeds, they are a limited interface for humanoids that need to perform complex whole-body motions. Furthermore, RL tracking policies for whole-body motions typically have limited information about the desired future motion, preventing them from performing controlled deviations to achieve long-term task success; such information is particularly relevant when a controller must prepare for transitions between behaviors. We address these challenges using concise motion representa",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-28T11:29:32.048Z"
-  },
-  {
     "title": "SVIn+: Multi-Modal Framework for Robust Underwater State Estimation using 3D Sonar, Visual-Inertial, Water-Pressure, and DVL",
     "url": "https://arxiv.org/abs/2610.36454",
     "desc": "arXiv:2610.36454v1 Announce Type: new Abstract: As expansion and scalability in underwater oper- ations becomes more important and challenging, autonomous underwater vehicles (AUVs) become more relevant and the necessity for reliable autonomy more critical. A fundamental challenge in any autonomous underwater operation, from control to safe navigation and mapping, is state estimation; a notorious hard problem to address, especially in low visibility conditions. In this paper, we tackle this problem, by presenting SVIn+, a multi-sensor framework for robust state estimation of AUVs equipped with",
@@ -21978,5 +21945,38 @@
     "tier": "community",
     "type": "rss",
     "fetchedAt": "2026-12-11T12:12:47.788Z"
+  },
+  {
+    "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+    "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+    "desc": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a...",
+    "publishedAt": "2026-12-11T22:35:56.000Z",
+    "sourceId": "nvidia_dev",
+    "sourceName": "NVIDIA 技术博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-12T08:55:11.220Z"
+  },
+  {
+    "title": "The hidden data problem holding back physical AI",
+    "url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+    "desc": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden data problem holding back physical AI appeared first on The Robot Report .",
+    "publishedAt": "2026-12-11T22:37:08.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-12T08:55:11.302Z"
+  },
+  {
+    "title": "Why cataract surgery is an eye-opening challenge for robots",
+    "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/",
+    "desc": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. The post Why cataract surgery is an eye-opening challenge for robots appeared first on The Robot Report .",
+    "publishedAt": "2026-12-11T18:52:13.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-12T08:55:11.302Z"
   }
 ]
