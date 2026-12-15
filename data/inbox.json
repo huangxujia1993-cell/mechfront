@@ -1,49 +1,5 @@
 [
   {
-    "title": "SVIn+: Multi-Modal Framework for Robust Underwater State Estimation using 3D Sonar, Visual-Inertial, Water-Pressure, and DVL",
-    "url": "https://arxiv.org/abs/2610.36454",
-    "desc": "arXiv:2610.36454v1 Announce Type: new Abstract: As expansion and scalability in underwater oper- ations becomes more important and challenging, autonomous underwater vehicles (AUVs) become more relevant and the necessity for reliable autonomy more critical. A fundamental challenge in any autonomous underwater operation, from control to safe navigation and mapping, is state estimation; a notorious hard problem to address, especially in low visibility conditions. In this paper, we tackle this problem, by presenting SVIn+, a multi-sensor framework for robust state estimation of AUVs equipped with",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-28T11:29:32.048Z"
-  },
-  {
-    "title": "GRAFT: Geometry-Aware Residual Adaptation for Foundation Trackers",
-    "url": "https://arxiv.org/abs/2610.36507",
-    "desc": "arXiv:2610.36507v1 Announce Type: new Abstract: Humanoid behavior foundation models (BFMs) provide reusable whole-body motion priors: given a kinematic reference, they generate coordinated joint commands for motion replay, teleoperation, and VLA control. However, trained primarily on flat-ground motion, BFMs lack an explicit mechanism to adapt foot placement, swing clearance, and contact timing to local terrain. Many terrain-aware BFM approaches address this limitation by retraining or fine-tuning the tracker together with perception, incurring substantial data and computation costs while coup",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-28T11:29:32.048Z"
-  },
-  {
-    "title": "RoboAuto: Autonomous Robot Program Search through Multi-Level Physical Understanding",
-    "url": "https://arxiv.org/abs/2610.36533",
-    "desc": "arXiv:2610.36533v1 Announce Type: new Abstract: Recently, LLM-based autonomous agents have shown strong capabilities in iteratively generating, evaluating, and refining executable solutions. In robotic manipulation, Code-as-Policy lets these agents search over modular and editable robot programs. However, effective program search requires physical understanding: agents must understand how objects can be manipulated, how scene geometry constrains actions, and why interactions succeed or fail. Existing methods rely mainly on execution feedback for program refinement, often leaving these physical",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-28T11:29:32.048Z"
-  },
-  {
-    "title": "A generalist policy for muscle-driven control across individual musculoskeletal models",
-    "url": "https://arxiv.org/abs/2610.36535",
-    "desc": "arXiv:2610.36535v1 Announce Type: new Abstract: Differences in musculoskeletal morphology challenge policy reuse across individual models. Here we present MyoAcross, a framework that combines individual musculoskeletal model construction, morphology-conditioned policy learning and virtual model augmentation to enable muscle-driven reference-motion tracking without individual fine-tuning. Across 31 held-out individual models, MyoAcross achieves 99.24% completion and reduces tracking error by 22.60% relative to an unconditioned multilayer perceptron. Policy reuse extends to models of 22 held-out",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-28T11:29:32.048Z"
-  },
-  {
     "title": "A Trainable CPG Framework for Quadruped Locomotion",
     "url": "https://arxiv.org/abs/2610.36537",
     "desc": "arXiv:2610.36537v1 Announce Type: new Abstract: We present CPG-ENN, a trainable quadruped locomotion framework that combines explicit neural coordination with learned motion realization. A symmetry-based eight-neuron central pattern generator (CPG) supplies gait rhythms, while a pretrained, leg-shared execution neural network (ENN) maps rhythmic signals and trajectory parameters to joint-angle references without online inverse kinematics. A single feedback policy modulates six physically interpretable trajectory variables. The controller tracks planar velocity and yaw-rate commands across walk",
@@ -21978,5 +21934,49 @@
     "tier": "media",
     "type": "rss",
     "fetchedAt": "2026-12-12T08:55:11.302Z"
+  },
+  {
+    "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+    "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+    "desc": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots [&#8230;]",
+    "publishedAt": "2026-12-14T17:00:57.000Z",
+    "sourceId": "nvidia_blog",
+    "sourceName": "NVIDIA 官方博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-15T08:50:54.519Z"
+  },
+  {
+    "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+    "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+    "desc": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
+    "publishedAt": "2026-12-14T17:00:00.000Z",
+    "sourceId": "nvidia_dev",
+    "sourceName": "NVIDIA 技术博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-15T08:50:54.816Z"
+  },
+  {
+    "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+    "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+    "desc": "Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver parameters, and developing...",
+    "publishedAt": "2026-12-14T17:00:00.000Z",
+    "sourceId": "nvidia_dev",
+    "sourceName": "NVIDIA 技术博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-15T08:50:54.816Z"
+  },
+  {
+    "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+    "url": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+    "desc": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2007, SEOUL RSS 2027 : 6–11 July 2027, ATHENS Enjoy today’s videos! We took Kangaroo again off the lab floor and onto pavement, grass, dirt and sand in Barcelona, walking, jumping down and jogging with the team, with no mats or staged surfaces. The point for us isn’t the stunt but the platform: hardware robust enough to take outsid",
+    "publishedAt": "2026-12-11T17:30:02.000Z",
+    "sourceId": "ieee_robotics",
+    "sourceName": "IEEE Spectrum Robotics",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-15T08:50:55.133Z"
   }
 ]
