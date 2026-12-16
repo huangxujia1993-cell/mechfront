@@ -1,38 +1,5 @@
 [
   {
-    "title": "SWIM: Learning What Matters from Behaviors for JEPA World Models",
-    "url": "https://arxiv.org/abs/2610.36662",
-    "desc": "arXiv:2610.36662v1 Announce Type: new Abstract: Joint-embedding predictive architectures (JEPAs) enable world models to plan from images by predicting future embeddings. However, their visual prediction objectives do not explicitly incorporate task-relevant state information, so the physical state that determines task progress may not be reliably captured in the latent space. Supervising world models with simulator state can make planning more informative, but it requires deciding which state features matter. Features are typically selected by hand or weighted uniformly, and a uniform weightin",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-28T11:29:32.048Z"
-  },
-  {
-    "title": "From Biological Curves to Soft Modular Robots: Learning-Based Inverse Design with Uncertainty-Guided Refinement",
-    "url": "https://arxiv.org/abs/2610.36681",
-    "desc": "arXiv:2610.36681v1 Announce Type: new Abstract: Animals exhibit diverse shape-changing behaviors, from the undulatory swimming of eels to the arching movements of inchworms. Reproducing these biological shapes with modular soft robots offers a promising approach to developing versatile bioinspired robotic systems. However, translating a desired shape into a feasible robotic configuration remains challenging. Existing cable-driven modular soft robots rely on computationally expensive physics-based modeling and combinatorial search for inverse design, making it difficult to efficiently reproduce",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-28T11:29:32.048Z"
-  },
-  {
-    "title": "RoboSTD: Zero-Shot Single-to-Dual Transfer via Sagittal Mirroring for Bimanual Learning",
-    "url": "https://arxiv.org/abs/2610.36685",
-    "desc": "arXiv:2610.36685v1 Announce Type: new Abstract: Bimanual robot manipulation plays an important role in real-world robotic applications, but the high cost of collecting bimanual demonstrations limits the scalable development of bimanual policy learning. Meanwhile, existing single-arm manipulation data are difficult to directly transfer to bimanual systems due to the Single-to-Dual gap in action spaces, coordination requirements, and arm-side spatial preference. To address this issue, we propose RoboSTD, a zero-shot Single-to-Dual data construction method for bimanual robot learning. RoboSTD fir",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-28T11:29:32.048Z"
-  },
-  {
     "title": "TOPS: Reshaping Flow Source and Transport for Multi-Task Robot Manipulation",
     "url": "https://arxiv.org/abs/2610.36694",
     "desc": "arXiv:2610.36694v1 Announce Type: new Abstract: Flow-based policies for language-conditioned multi-task manipulation commonly share a single $\\textit{Gaussian}$ source prior and a common linear transport path across tasks. However, reliably executing multiple tasks with distinct motion requirements remains challenging for a shared policy. We introduce $\\textbf{TOPS}$ ($\\textbf{T}$ask-$\\textbf{O}$riented $\\textbf{P}$riors and $\\textbf{S}$chedules), which adapts the flow source prior and interpolation schedule to each task without modifying the network architecture. TOPS first constructs multimo",
@@ -21977,5 +21944,37 @@
     "tier": "official",
     "type": "webpage",
     "fetchedAt": "2026-12-16T05:09:21.012Z"
+  },
+  {
+    "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+    "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+    "desc": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
+    "publishedAt": "2026-12-16T16:00:00.000Z",
+    "sourceId": "nvidia_dev",
+    "sourceName": "NVIDIA 技术博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-16T16:13:49.116Z"
+  },
+  {
+    "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+    "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+    "desc": "The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments. The new capability could also vastly expand the range of environments and the scope of tasks humanoids could perform, enabling deployments in disaster zones, warehouses, or as household help. Developed by a team of researchers from the University of Hong Kong and the Chinese embodied AI company Kinetix , the SMASH humanoid system is one of many robots to have tried their hand at the world’s most pop",
+    "publishedAt": "2026-12-16T15:00:02.000Z",
+    "sourceId": "ieee_robotics",
+    "sourceName": "IEEE Spectrum Robotics",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-16T16:13:49.455Z"
+  },
+  {
+    "title": "At CES 2027, Dassault Systèmes Brings the Science of Beauty to Life with Virtual Twins",
+    "url": "https://www.3ds.com/newsroom/media-alerts/ces-2027-dassault-systemes-brings-science-beauty-life-virtual-twins",
+    "publishedAt": null,
+    "sourceId": "3ds_newsroom",
+    "sourceName": "达索系统新闻室",
+    "tier": "official",
+    "type": "webpage",
+    "fetchedAt": "2026-12-16T16:13:53.675Z"
   }
 ]
