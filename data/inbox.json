@@ -1,71 +1,5 @@
 [
   {
-    "title": "A Trainable CPG Framework for Quadruped Locomotion",
-    "url": "https://arxiv.org/abs/2610.36537",
-    "desc": "arXiv:2610.36537v1 Announce Type: new Abstract: We present CPG-ENN, a trainable quadruped locomotion framework that combines explicit neural coordination with learned motion realization. A symmetry-based eight-neuron central pattern generator (CPG) supplies gait rhythms, while a pretrained, leg-shared execution neural network (ENN) maps rhythmic signals and trajectory parameters to joint-angle references without online inverse kinematics. A single feedback policy modulates six physically interpretable trajectory variables. The controller tracks planar velocity and yaw-rate commands across walk",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-28T11:29:32.048Z"
-  },
-  {
-    "title": "CARD: Contact-Anchored Retargeting for Dexterous Manipulation",
-    "url": "https://arxiv.org/abs/2610.36539",
-    "desc": "arXiv:2610.36539v1 Announce Type: new Abstract: Humans are dexterous, but traditional data collection paradigms such as teleoperation, kinesthetic teaching, and wearable exoskeletons force humans to act through the robot embodiment, bottlenecking their dexterity. Retargeting can avoid this. However, existing methods purely translate kinematics and ignore the real-world contact dynamics essential for task success. We present CARD: Contact-Anchored Retargeting for Dexterous Manipulation, a simulator and object-free framework that retargets human demonstrations to robot actions by explicitly pres",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-28T11:29:32.048Z"
-  },
-  {
-    "title": "REACH: An RL-based Hierarchical Humanoid Crawling Framework for Adaptable Confined Space Traversal",
-    "url": "https://arxiv.org/abs/2610.36546",
-    "desc": "arXiv:2610.36546v1 Announce Type: new Abstract: Humanoid locomotion in confined spaces requires continuous height adaptation across multiple locomotion modes, yet most existing approaches remain limited to height-adjustable bipedal walking. We present REACH, an RL-based hierarchical framework that enables a Unitree G1 humanoid to traverse height-constrained environments through variable-height bipedal walking and crawling. The learned policies regulate body height over complementary command ranges of 1.27--0.50m in bipedal locomotion and 0.50--0.20m in crawling, extending traversal beyond the ",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-28T11:29:32.048Z"
-  },
-  {
-    "title": "OpenJaws: An Open Hardware UMI Framework with Stereo Localization for Generalist Manipulation",
-    "url": "https://arxiv.org/abs/2610.36598",
-    "desc": "arXiv:2610.36598v1 Announce Type: new Abstract: Handheld data-collection interfaces such as the Universal Manipulation Interface (UMI) allow manipulation demonstrations to be gathered in the wild without a robot in the loop, but the quality of the resulting action labels is bounded by the accuracy of vision-based localization. Existing systems recover end-effector pose from monocular visual-inertial odometry, which is subject to scale ambiguity and drift, or delegate tracking to closed-source modules and external infrastructure that reintroduce cost and setup burden. We present OpenJaws, a ful",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-28T11:29:32.048Z"
-  },
-  {
-    "title": "Camera-to-Quadruped Robot Pose Estimation from Sequential Images",
-    "url": "https://arxiv.org/abs/2610.36599",
-    "desc": "arXiv:2610.36599v1 Announce Type: new Abstract: Quadruped robots are increasingly deployed in hazardous environments such as disaster response and facility inspection, where external-camera monitoring is essential for safe operation. This setting is challenging because quadrupeds are articulated systems with time-varying leg joints, leg symmetry, and frequent self-occlusions, which make keypoint correspondence ambiguous. Moreover, no public benchmark exists, making quantitative comparison difficult. To address these challenges, we propose QuadPose, which estimates the full-body 18-DoF pose (6-",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-28T11:29:32.048Z"
-  },
-  {
-    "title": "Mimetic Embodiment Transfer of Human-Humanoid Interaction from In-the-Wild Videos",
-    "url": "https://arxiv.org/abs/2610.36615",
-    "desc": "arXiv:2610.36615v1 Announce Type: new Abstract: Enabling a humanoid to interact naturally with human partners requires preserving not only individual motions but also the spatial, semantic, and contact relationships underlying the interaction (i.e., hugging, dancing, hand-shaking, etc.). Furthermore, a practical solution should generalize across various humanoid embodiments with distinct morphologies and kinematic constraints. To tackle this challenge, we propose HumiTransfer, a mimetic embodiment transfer framework that converts in-the-wild human-human interaction videos into physically plaus",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-28T11:29:32.048Z"
-  },
-  {
     "title": "SWIM: Learning What Matters from Behaviors for JEPA World Models",
     "url": "https://arxiv.org/abs/2610.36662",
     "desc": "arXiv:2610.36662v1 Announce Type: new Abstract: Joint-embedding predictive architectures (JEPAs) enable world models to plan from images by predicting future embeddings. However, their visual prediction objectives do not explicitly incorporate task-relevant state information, so the physical state that determines task progress may not be reliably captured in the latent space. Supervising world models with simulator state can make planning more informative, but it requires deciding which state features matter. Features are typically selected by hand or weighted uniformly, and a uniform weightin",
@@ -21978,5 +21912,70 @@
     "tier": "media",
     "type": "rss",
     "fetchedAt": "2026-12-15T08:50:55.133Z"
+  },
+  {
+    "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+    "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+    "desc": "This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility SDK 1.621 makes...",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "sourceId": "nvidia_dev",
+    "sourceName": "NVIDIA 技术博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-16T05:09:17.051Z"
+  },
+  {
+    "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+    "desc": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
+    "publishedAt": "2026-12-15T16:00:00.000Z",
+    "sourceId": "nvidia_dev",
+    "sourceName": "NVIDIA 技术博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-16T05:09:17.051Z"
+  },
+  {
+    "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+    "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+    "desc": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now underway elsewhere: on real production lines. TARSBOT contends that embodied intelligence will not mature merely by attaching a large language model (LLM) to a robot. Industrial deployment requires a different kind of foundation model — one trained for the physical world, not only",
+    "publishedAt": "2026-12-15T09:00:02.000Z",
+    "sourceId": "ieee_robotics",
+    "sourceName": "IEEE Spectrum Robotics",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-16T05:09:17.276Z"
+  },
+  {
+    "title": "MATE-CAD: Mechanical Assembly Testing and Evaluation for CAD Generation",
+    "url": "https://arxiv.org/abs/2612.24648v1",
+    "desc": "A generated CAD assembly can look correct yet connect its parts incorrectly or permit the wrong motion. We introduce MATE-CAD (Mechanical Assembly Testing and Evaluation for CAD Generation), a benchmark that evaluates part geometry and mechanical relationships together. We curate 411 complete assemblies and 2,668 two-part assemblies from Fusion 360 Gallery. For each assembly, we derive paired natural and engineering descriptions from rendered views and CAD records to vary the input detail while keeping the reference fixed. Whole-assembly normalization accounts for differences in scale and pose",
+    "publishedAt": "2026-12-15T15:16:06.000Z",
+    "sourceId": "arxiv_text2cad",
+    "sourceName": "arXiv 关键词订阅：text-to-CAD / CAD 生成",
+    "tier": "community",
+    "type": "json",
+    "fetchedAt": "2026-12-16T05:09:18.003Z"
+  },
+  {
+    "title": "Numbers Matter: Rethinking Numerical Reasoning for CAD Generation",
+    "url": "https://arxiv.org/abs/2612.23178v1",
+    "desc": "Recent advances in multimodal large language models have enabled the generation of executable parametric CAD programs from images, combining modeling operations with numerical parameters. Yet, knowing which operations to perform is not enough to reconstruct the correct geometry; the numerical parameters determine what these operations actually construct. Unlike ordinary text, CAD numbers are continuous and spatially interdependent, jointly defining the final 3D shape. While existing methods largely focus on planning modeling operations, numerical parameters are still commonly predicted as text",
+    "publishedAt": "2026-12-14T19:02:17.000Z",
+    "sourceId": "arxiv_text2cad",
+    "sourceName": "arXiv 关键词订阅：text-to-CAD / CAD 生成",
+    "tier": "community",
+    "type": "json",
+    "fetchedAt": "2026-12-16T05:09:18.003Z"
+  },
+  {
+    "title": "Synopsys to Showcase AI-Powered Engineering Advancements at CES 2027",
+    "url": "https://news.synopsys.com/2026-12-15-Synopsys-to-Showcase-AI-Powered-Engineering-Advancements-at-CES-2027",
+    "publishedAt": null,
+    "sourceId": "synopsys_news",
+    "sourceName": "Synopsys（Ansys）新闻室",
+    "tier": "official",
+    "type": "webpage",
+    "fetchedAt": "2026-12-16T05:09:21.012Z"
   }
 ]
