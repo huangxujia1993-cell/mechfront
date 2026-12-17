@@ -1,27 +1,5 @@
 [
   {
-    "title": "Integrated Design and Reproducible Feasibility Analysis of a Four-Wheel Rover with Packet-Commanded Imaging, LiDAR Ranging, and Learning-Assisted Target Recognition",
-    "url": "https://arxiv.org/abs/2610.36816",
-    "desc": "arXiv:2610.36816v1 Announce Type: new Abstract: This study develops an integrated, reproducible design assessment for a four-wheel educational rover intended for the high-school remote-control division of the 2027 NASA Human Exploration Rover Challenge. The architecture combines commercial differential drive control, independently sprung wheel carriers, separate drive and task batteries, and a Raspberry Pi-based subsystem that executes received imaging and ranging commands. The analysis reconciles component lists with dimensioned computer-aided design views, derives mobility and electrical con",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-28T11:29:32.048Z"
-  },
-  {
-    "title": "TAPESTRY: A Single Backbone for Video Generation and Robot Control",
-    "url": "https://arxiv.org/abs/2610.36823",
-    "desc": "arXiv:2610.36823v1 Announce Type: new Abstract: Pretrained video generation models encode rich priors about physical interactions, but leveraging them for robot control typically requires either resource-intensive video generation at test time or action heads trained from scratch that do not fully utilize the pretrained backbone. We introduce Tokenizing Actions as Video Patches in a Shared Transformer Policy (TAPESTRY), a world action model that repurposes a pretrained video diffusion transformer into a robotic policy without requiring video generation at inference. Our key idea is to treat ro",
-    "publishedAt": "2026-10-28T04:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-10-28T11:29:32.048Z"
-  },
-  {
     "title": "HC2Robot: Hyper-Connection Transformers with Predicted Foresight for Multi-Terrain Humanoid Parkour",
     "url": "https://arxiv.org/abs/2610.36825",
     "desc": "arXiv:2610.36825v1 Announce Type: new Abstract: Humanoid parkour requires robots to reason about future footholds and whole-body motions over highly discontinuous terrain. We revisit the information asymmetry in asymmetric actor-critic learning for perceptive humanoid locomotion: the critic exploits privileged simulator signals during training, whereas the deployable actor operates solely from onboard perception. We argue that the key is not exposing privileged information to the actor, but learning a deployable approximation of it to narrow the information gap between training and deployment.",
@@ -21976,5 +21954,27 @@
     "tier": "media",
     "type": "rss",
     "fetchedAt": "2026-12-16T23:29:32.009Z"
+  },
+  {
+    "title": "Agility Robotics expects $183M in expenses in 2026, with &#8220;negligible&#8221; revenue",
+    "url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+    "desc": "Agility Robotics signed eight new customer facility deployments in 2026, five since its Investor Day in October. The post Agility Robotics expects $183M in expenses in 2026, with &#8220;negligible&#8221; revenue appeared first on The Robot Report .",
+    "publishedAt": "2026-12-16T23:35:43.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-17T03:28:39.549Z"
+  },
+  {
+    "title": "Numbers Matter: Rethinking Numerical Reasoning for CAD Generation",
+    "url": "https://arxiv.org/abs/2612.23178v2",
+    "desc": "Recent advances in multimodal large language models have enabled the generation of executable parametric CAD programs from images, combining modeling operations with numerical parameters. Yet, knowing which operations to perform is not enough to reconstruct the correct geometry; the numerical parameters determine what these operations actually construct. Unlike ordinary text, CAD numbers are continuous and spatially interdependent, jointly defining the final 3D shape. While existing methods largely focus on planning modeling operations, numerical parameters are still commonly predicted as text",
+    "publishedAt": "2026-12-14T19:02:17.000Z",
+    "sourceId": "arxiv_text2cad",
+    "sourceName": "arXiv 关键词订阅：text-to-CAD / CAD 生成",
+    "tier": "community",
+    "type": "json",
+    "fetchedAt": "2026-12-17T03:28:40.582Z"
   }
 ]
