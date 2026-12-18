@@ -1,71 +1,5 @@
 [
   {
-    "title": "$A^3$-VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation",
-    "url": "https://arxiv.org/abs/2611.06447",
-    "desc": "arXiv:2611.06447v1 Announce Type: new Abstract: Vision-Language-Action Models (VLAs) enable robots to perform manipulation tasks by leveraging Vision-Language Models (VLMs) to process visual observations and language instructions. However, the action prediction objective itself lacks fine-grained task-specific perceptual supervision, making it prone to relying on task-irrelevant visual shortcuts, leading attention away from target objects and key interaction areas, thereby limiting its operational performance and generalization ability. To address this, we propose Automatic Perception-Guided A",
-    "publishedAt": "2026-11-05T05:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-11-05T13:24:47.265Z"
-  },
-  {
-    "title": "Beyond Infraction Scores: Failure-Boundary Profiles for Closed-Loop Evaluation of Driving and Robot Navigation Agents",
-    "url": "https://arxiv.org/abs/2611.06453",
-    "desc": "arXiv:2611.06453v1 Announce Type: new Abstract: Closed-loop driving benchmarks in CARLA rank agents by a driving score that multiplies route completion by an infraction penalty. This score does not distinguish an agent that stops in front of an obstacle from one that pushes past it. In a corridor closed by two parked cars, for example, one agent that drives through with contact averages 52.2 on the blocked widths, while the agents that stop average between 37.8 and 40.6. We propose failure-boundary profiles, an evaluation in which each scenario family varies one measured factor, such as corrid",
-    "publishedAt": "2026-11-05T05:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-11-05T13:24:47.265Z"
-  },
-  {
-    "title": "Robocasa-Mem: Benchmarking Environment and Process Memory in Long-Horizon Mobile Manipulation",
-    "url": "https://arxiv.org/abs/2611.06475",
-    "desc": "arXiv:2611.06475v1 Announce Type: new Abstract: In the real world, mobile manipulation robots must perform complex object interactions and make multi-step decisions, often relying on task-relevant information that is no longer observable. However, existing benchmarks provide limited evaluation of such memory-dependent decision-making in mobile manipulation. To address this gap, we introduce RoboCasa-Mem, a new benchmark comprising nine mobile manipulation tasks that require agents to use interaction history at key decision points. Specifically, the tasks are grouped into two categories of memo",
-    "publishedAt": "2026-11-05T05:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-11-05T13:24:47.265Z"
-  },
-  {
-    "title": "H^2MARL: Hierarchical Heterogeneous Multi-agent Reinforcement Learning for Humanoid Robot Control",
-    "url": "https://arxiv.org/abs/2611.06523",
-    "desc": "arXiv:2611.06523v1 Announce Type: new Abstract: Coordinated whole-body control of humanoid robots remains challenging due to high-dimensional coupled dynamics and substantial physical heterogeneity across joint degrees of freedom (JDoFs). Existing multi-agent reinforcement learning methods either employ coarse agent partitions or directly apply generic heterogeneous-agent algorithms, while hierarchical controllers commonly optimize high-level planning and low-level execution independently, leading to uncoordinated motion. In this paper, we propose H^2MARL, a hierarchical heterogeneous multi-ag",
-    "publishedAt": "2026-11-05T05:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-11-05T13:24:47.265Z"
-  },
-  {
-    "title": "Playing Soccer Like Humans Do: Learning Versatile and Agile Humanoid Soccer via Latent Motion Priors",
-    "url": "https://arxiv.org/abs/2611.06564",
-    "desc": "arXiv:2611.06564v1 Announce Type: new Abstract: Humanoid soccer requires a robot to seamlessly combine agile locomotion, ball manipulation, and impact-rich contact dynamics across a continuous, dynamic behavioral spectrum. Yet existing approaches either cover only a limited set of skills, or forego motion priors entirely and produce unnatural behaviors, leaving the combination of a unified skill set and human-like motion quality unaddressed. We present soccerbot, a hierarchical reinforcement learning framework that resolves both limitations through a structured latent motion prior distilled fr",
-    "publishedAt": "2026-11-05T05:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-11-05T13:24:47.265Z"
-  },
-  {
-    "title": "FOSCo-Net: Ego-centric Voxel Completion for Forest LiDAR Occlusions",
-    "url": "https://arxiv.org/abs/2611.06588",
-    "desc": "arXiv:2611.06588v1 Announce Type: new Abstract: Ground robots operating in temperate forests suffer from systematic LiDAR occlusions caused by tree trunks, creating persistent blind regions that degrade traversability estimation. In this paper, we propose FOSCo-Net, a self-supervised voxel completion framework that learns to reconstruct occluded geometry from a single scan using temporally accumulated observations as automatic supervision, and we evaluate cylindrical and Cartesian ego-centric grids with multiple decoder designs. FOSCo-Net consistently improves reconstruction quality and traver",
-    "publishedAt": "2026-11-05T05:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-11-05T13:24:47.265Z"
-  },
-  {
     "title": "Dynamic Shape Control of Soft Trunk Robots",
     "url": "https://arxiv.org/abs/2611.06625",
     "desc": "arXiv:2611.06625v1 Announce Type: new Abstract: Controlling the shape profile of soft trunk robots extends their reach into complex regions of the workspace and enhances their use in practical applications. Recent advances in soft robot design have enabled soft trunk robots to achieve greater flexibility in conforming to complex shapes. Specifically, trunk robots whose geometries are designed as helicoids have been shown to enable extreme shape-changing capabilities. Their compliance makes them highly nonlinear, which in turn makes shape control difficult. On similar tendon-driven trunk robots",
@@ -21982,5 +21916,70 @@
     "tier": "community",
     "type": "rss",
     "fetchedAt": "2026-12-18T11:31:29.976Z"
+  },
+  {
+    "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+    "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+    "desc": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
+    "publishedAt": "2026-12-18T17:00:00.000Z",
+    "sourceId": "nvidia_dev",
+    "sourceName": "NVIDIA 技术博客",
+    "tier": "official",
+    "type": "rss",
+    "fetchedAt": "2026-12-18T21:16:01.680Z"
+  },
+  {
+    "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+    "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+    "desc": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help. The post Boston Dynamics targets 2x speed improvement after Atlas pilot appeared first on The Robot Report .",
+    "publishedAt": "2026-12-18T20:44:04.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-18T21:16:01.803Z"
+  },
+  {
+    "title": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
+    "url": "https://www.therobotreport.com/createme-wants-to-use-robots-to-change-how-we-make-clothes-starting-with-t-shirts/",
+    "desc": "CreateMe's robots apply its adhesive in patterns that mimic stitches, giving its clothing the same stretch and durability as sewn clothing. The post CreateMe wants to use robots to change how we make clothes, starting with T-shirts appeared first on The Robot Report .",
+    "publishedAt": "2026-12-17T19:18:33.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-18T21:16:01.803Z"
+  },
+  {
+    "title": "Intel&#8217;s VP of robotics on how physical AI can move from demos to deployments",
+    "url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
+    "desc": "Intel's Nagesh Puppala gives us an update on how Intel is supporting the robotics development community. The post Intel&#8217;s VP of robotics on how physical AI can move from demos to deployments appeared first on The Robot Report .",
+    "publishedAt": "2026-12-17T16:27:38.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-18T21:16:01.803Z"
+  },
+  {
+    "title": "How to win your first customers in robotics",
+    "url": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
+    "desc": "Chef Robotics explains how startups can win their first customers, validate product-market fit, reduce risks, and avoid pilot purgatory. The post How to win your first customers in robotics appeared first on The Robot Report .",
+    "publishedAt": "2026-12-17T15:55:53.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-18T21:16:01.803Z"
+  },
+  {
+    "title": "Celebrating 40 Years of Synopsys",
+    "url": "https://news.synopsys.com/2026-12-18-Celebrating-40-Years-of-Synopsys",
+    "publishedAt": null,
+    "sourceId": "synopsys_news",
+    "sourceName": "Synopsys（Ansys）新闻室",
+    "tier": "official",
+    "type": "webpage",
+    "fetchedAt": "2026-12-18T21:16:04.471Z"
   }
 ]
