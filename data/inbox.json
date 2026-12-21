@@ -1,16 +1,5 @@
 [
   {
-    "title": "Dynamic Shape Control of Soft Trunk Robots",
-    "url": "https://arxiv.org/abs/2611.06625",
-    "desc": "arXiv:2611.06625v1 Announce Type: new Abstract: Controlling the shape profile of soft trunk robots extends their reach into complex regions of the workspace and enhances their use in practical applications. Recent advances in soft robot design have enabled soft trunk robots to achieve greater flexibility in conforming to complex shapes. Specifically, trunk robots whose geometries are designed as helicoids have been shown to enable extreme shape-changing capabilities. Their compliance makes them highly nonlinear, which in turn makes shape control difficult. On similar tendon-driven trunk robots",
-    "publishedAt": "2026-11-05T05:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-11-05T13:24:47.265Z"
-  },
-  {
     "title": "SCRUB: Contact-Based Surface-Frame Estimation for Force-Motion Control with an Armless Quadruped",
     "url": "https://arxiv.org/abs/2611.06649",
     "desc": "arXiv:2611.06649v1 Announce Type: new Abstract: Wiping, sanding, and inspection robots press a sliding tool on a surface with controlled force. Controlling that force needs the surface normal, which is unknown on real-world, unmapped surfaces. Surface-normal estimators can help estimate the surface normal, but they either need a friction model or assume that the instantaneous tool velocity lies along the surface; however, walking violates this assumption. We propose SCRUB, a contact-based surface-frame estimator, which lets an armless quadruped slide a body-mounted tool along near-vertical sur",
@@ -21981,5 +21970,16 @@
     "tier": "official",
     "type": "webpage",
     "fetchedAt": "2026-12-18T21:16:04.471Z"
+  },
+  {
+    "title": "Video Friday: All Terrain Quadruped Rocks Arms",
+    "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+    "desc": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2007, SEOUL RSS 2027 : 6–11 July 2027, ATHENS Enjoy today’s videos! Meet Kyon, IIT’s new modular quadruped robot equipped with two arms developed by our Humanoids and Human Centered Mechatronics (HHCM) Lab, led by Nikos Tsagarakis. It is a research platform designed for real-world scenarios such as emergencies and hard-to-reach env",
+    "publishedAt": "2026-12-18T17:30:01.000Z",
+    "sourceId": "ieee_robotics",
+    "sourceName": "IEEE Spectrum Robotics",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-21T23:44:28.285Z"
   }
 ]
