@@ -1,27 +1,5 @@
 [
   {
-    "title": "SCRUB: Contact-Based Surface-Frame Estimation for Force-Motion Control with an Armless Quadruped",
-    "url": "https://arxiv.org/abs/2611.06649",
-    "desc": "arXiv:2611.06649v1 Announce Type: new Abstract: Wiping, sanding, and inspection robots press a sliding tool on a surface with controlled force. Controlling that force needs the surface normal, which is unknown on real-world, unmapped surfaces. Surface-normal estimators can help estimate the surface normal, but they either need a friction model or assume that the instantaneous tool velocity lies along the surface; however, walking violates this assumption. We propose SCRUB, a contact-based surface-frame estimator, which lets an armless quadruped slide a body-mounted tool along near-vertical sur",
-    "publishedAt": "2026-11-05T05:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-11-05T13:24:47.265Z"
-  },
-  {
-    "title": "Detecting Silent Action-Interface Mismatch with Calibrated Relational World Models",
-    "url": "https://arxiv.org/abs/2611.06653",
-    "desc": "arXiv:2611.06653v1 Announce Type: new Abstract: A robot action can satisfy shape and range constraints yet carry the wrong semantics: axes may be permuted, signs inverted, rotations rescaled, or gripper polarity reversed. We study learned state-action-effect relations as offline contracts for detecting these mismatches and ranking their likely fields. Clean held-out transitions calibrate alarms; a fixed inverse vocabulary supports closed-set localization. On ten LIBERO Spatial tasks comprising 432 source episodes, a capacity-controlled comparison at 2.5% empirical clean false-positive rate giv",
-    "publishedAt": "2026-11-05T05:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-11-05T13:24:47.265Z"
-  },
-  {
     "title": "Compounding Physical RSI: Turning Execution Failure into Inherited Capability",
     "url": "https://arxiv.org/abs/2611.06654",
     "desc": "arXiv:2611.06654v1 Announce Type: new Abstract: Generalist robot policies are trained on static offline datasets, yet physical manipulation unfolds sequentially across stages. Because a weakness in a downstream stage remains unobservable until the policy passes earlier ones, each resolved bottleneck exposes the next hidden failure mode. This staged structure calls for Recursive Self-Improvement (RSI), in which a policy iteratively executes, diagnoses failures, and updates itself. Moreover, because task completion behaves like a product of stage-level pass rates, recursive gains can multiply ac",
@@ -21981,5 +21959,27 @@
     "tier": "media",
     "type": "rss",
     "fetchedAt": "2026-12-21T23:44:28.285Z"
+  },
+  {
+    "title": "PhysCAD: physics-grounded text-to-CAD benchmarking and preference optimization",
+    "url": "https://arxiv.org/abs/2612.35089v1",
+    "desc": "Large language models have enabled Text-to-CAD systems that generate editable parametric models from natural-language descriptions. However, these systems are evaluated mainly in terms of program executability, geometric similarity, or visual plausibility. It therefore remains unclear whether a generated model can enter a simulation workflow and remain structurally reliable under load. We present PhysCAD, a framework in which a single pipeline, comprising program execution, volumetric meshing, and static finite-element analysis, serves as both the evaluation criterion and the source of the tra",
+    "publishedAt": "2026-12-21T16:03:43.000Z",
+    "sourceId": "arxiv_text2cad",
+    "sourceName": "arXiv 关键词订阅：text-to-CAD / CAD 生成",
+    "tier": "community",
+    "type": "json",
+    "fetchedAt": "2026-12-22T12:53:58.398Z"
+  },
+  {
+    "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+    "url": "https://arxiv.org/abs/2612.31817v1",
+    "desc": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activations to correct small synthetic bugs, yet it remained unclear whether they scale to multi-billion-parameter LLMs or yield a reusable algorithm. We evaluate autonomous weight-editing agents on 4B-27B LLMs for programmatic CAD generation under a held-out evaluation protocol. Gradient-free weight editing fails to bootstrap new CAD skills from s",
+    "publishedAt": "2026-12-19T01:12:38.000Z",
+    "sourceId": "arxiv_text2cad",
+    "sourceName": "arXiv 关键词订阅：text-to-CAD / CAD 生成",
+    "tier": "community",
+    "type": "json",
+    "fetchedAt": "2026-12-22T12:53:58.398Z"
   }
 ]
