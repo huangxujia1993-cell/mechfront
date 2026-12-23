@@ -1,16 +1,5 @@
 [
   {
-    "title": "Predicting Risks Before They Happen: Vision-Language Reasoning for Autonomous Driving",
-    "url": "https://arxiv.org/abs/2511.22928",
-    "desc": "arXiv:2511.22928v2 Announce Type: replace Abstract: % Waiting until a driving hazard becomes directly visible can leave an autonomous vehicle little time to respond. Observable precursors, such as another vehicle's unexpected braking, can provide evidence of a hidden hazard and an opportunity for earlier risk mitigation. However, existing driving datasets and language reasoning formulations provide limited supervision for connecting these precursors to potential risks and appropriate responses. We introduce PotentialRiskQA, an ego-view driving dataset that marks precursor and risk appearance t",
-    "publishedAt": "2026-11-11T05:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-11-11T12:52:48.093Z"
-  },
-  {
     "title": "Self-supervised Physics-Informed Manipulation of Deformable Linear Objects with Non-negligible Dynamics",
     "url": "https://arxiv.org/abs/2602.03623",
     "desc": "arXiv:2602.03623v2 Announce Type: replace Abstract: We address dynamic manipulation of deformable linear objects by presenting SPiD, a physics-informed self-supervised learning framework that couples an accurate deformable object model with an augmented self-supervised training strategy. On the modeling side, we extend a mass-spring model to more accurately capture object dynamics while remaining lightweight enough for high-throughput rollouts during self-supervised learning. On the learning side, we train a neural controller using a task-oriented cost, enabling end-to-end optimization through",
@@ -21983,5 +21972,16 @@
     "tier": "community",
     "type": "json",
     "fetchedAt": "2026-12-23T12:34:56.205Z"
+  },
+  {
+    "title": "The Top 5 Robotics Stories of 2026",
+    "url": "https://spectrum.ieee.org/top-robots-stories-2026",
+    "desc": "For better or worse (pretty sure it’s better, actually), 2026 was a somewhat less absolutely bonkers year for robotics compared to recent years. Don’t get me wrong—there’s still an uncomfortable amount of money being bet on robots solving all sorts of problems that arguably robots don’t need to be (and aren’t particularly suitable for) solving, but we’re also starting to see a reaction to all of the ungrounded hype of 2024 and 2025. And there has been a huge amount of progress. Things are a little bit slower, though, and perhaps even a little bit saner, with less of “humanoids will do everythi",
+    "publishedAt": "2026-12-23T15:00:02.000Z",
+    "sourceId": "ieee_robotics",
+    "sourceName": "IEEE Spectrum Robotics",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-23T22:02:35.995Z"
   }
 ]
