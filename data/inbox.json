@@ -1,16 +1,5 @@
 [
   {
-    "title": "Optimal Operating-Point Selection for Single-Linearization Trajectory Planning of Nonlinear Robot Manipulators",
-    "url": "https://arxiv.org/abs/2611.18935",
-    "desc": "arXiv:2611.18935v1 Announce Type: new Abstract: Single-point linearization provides a computationally efficient basis for optimization-based trajectory planning of nonlinear robot manipulators. However, planning performance depends on the selected linearization point. This paper presents an offline performance-driven approach that treats the location of a single linearization as an optimization variable. Candidate operating points are sampled from a common cubic seed trajectory, and each corresponding affine model is used to solve an identical constrained finite-horizon quadratic program (QP).",
-    "publishedAt": "2026-11-18T05:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-11-18T14:25:50.232Z"
-  },
-  {
     "title": "TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation",
     "url": "https://arxiv.org/abs/2611.18976",
     "desc": "arXiv:2611.18976v1 Announce Type: new Abstract: Recent humanoid loco-manipulation in articulated environments has largely focused on geometry-dominant interactions, where success is primarily determined by geometric alignment and motion execution. In contrast, forceful multi-finger manipulation requires the robot to adapt to real-world uncertainties in contact and interaction dynamics. We present Tactile-Driven Motor Adaptation (TMA) and an integrated whole-body system for zero-shot sim-to-real forceful humanoid manipulation, and study round-doorknob opening as a challenging benchmark requirin",
@@ -21986,5 +21975,16 @@
     "tier": "community",
     "type": "rss",
     "fetchedAt": "2026-12-24T12:43:00.884Z"
+  },
+  {
+    "title": "Humanoid Robots Take a Step Back From Legs",
+    "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+    "desc": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting. Cost, complexity, and the fundamental risk of a robot that has to constantly balance itself are all factors working against legged humanoids . Anywhere a legged robot is working around humans, it presents a potential danger of falling on them, which has made prospective custo",
+    "publishedAt": "2026-12-24T14:00:03.000Z",
+    "sourceId": "ieee_robotics",
+    "sourceName": "IEEE Spectrum Robotics",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-24T22:06:53.691Z"
   }
 ]
