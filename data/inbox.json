@@ -1,16 +1,5 @@
 [
   {
-    "title": "Robot Demonstration Videos Should Include Transparency Disclosures",
-    "url": "https://arxiv.org/abs/2611.18982",
-    "desc": "arXiv:2611.18982v1 Announce Type: new Abstract: This paper argues that the robotics and AI community should adopt disclosure standards for demonstration videos. As physical and financial constraints limit direct public access to embodied AI, public dissemination of progress in robotics is mainly through curated demonstration videos rather than direct experience with the technology. In a large-scale (N=9,341), pre-registered experiment across six countries, we find that the general public struggles to discern both the visual authenticity (e.g., distinguishing real footage from CGI) and behavior",
-    "publishedAt": "2026-11-18T05:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-11-18T14:25:50.232Z"
-  },
-  {
     "title": "Refinement vs. Replanning: Inference Compute Allocation in Robot Policies",
     "url": "https://arxiv.org/abs/2611.19034",
     "desc": "arXiv:2611.19034v1 Announce Type: new Abstract: A frozen chunked robot policy can spend deployment-time inference compute in two coupled ways: more work within each policy call to refine a predicted action chunk, or more frequent policy calls to replan from fresh observations. We study this allocation without updating model weights. Our evaluation procedure reports success with both nominal compute rate and complete attempt cost, selects comparisons on discovery tasks, and tests prespecified comparisons on held-out tasks. Comparisons added after inspecting the held-out results only summarize o",
@@ -21986,5 +21975,16 @@
     "tier": "community",
     "type": "json",
     "fetchedAt": "2026-12-25T03:17:45.653Z"
+  },
+  {
+    "title": "Video Friday: Happy Robot Holidays 2026!",
+    "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+    "desc": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2027, SEOUL RSS 2027 : 6–11 July 2027, ATHENS Enjoy today’s videos! Our robot dog Spot had big expectations for Christmas. Then he found only a tiny gift under the tree. Luckily, his humanoid colleague stepped in with a bigger present and some comforting pats. But Spot still wasn’t impressed. So we called in the heavy machinery: ou",
+    "publishedAt": "2026-12-25T17:00:02.000Z",
+    "sourceId": "ieee_robotics",
+    "sourceName": "IEEE Spectrum Robotics",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-25T22:03:09.888Z"
   }
 ]
