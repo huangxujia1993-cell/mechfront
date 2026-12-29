@@ -1,16 +1,5 @@
 [
   {
-    "title": "SuperGlance: Driving at a Glance with a Vision-Language Model",
-    "url": "https://arxiv.org/abs/2611.19138",
-    "desc": "arXiv:2611.19138v1 Announce Type: new Abstract: Autonomous driving is turning to vision-language-action models (VLAs). They answer and plan by decoding, one step at a time. Each step is another forward pass, so a plan can take over a second of GPU time. Embodied AI often pairs such a slow, reasoning System 2 with a fast System 1 that acts. Human drivers plan at a glance, with System 1. Faster designs usually put System 1 outside the vision-language model (VLM), in a planner without its abilities. Yet before a VLM writes its first token, it has already read the scene into one hidden state. We s",
-    "publishedAt": "2026-11-18T05:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-11-18T14:25:50.232Z"
-  },
-  {
     "title": "ImpedanceMimic: Learned Impedance as Action Space for Force-Accurate Motion Imitation",
     "url": "https://arxiv.org/abs/2611.19153",
     "desc": "arXiv:2611.19153v1 Announce Type: new Abstract: Recovering the forces behind a motion is ill-posed: different controllers can reproduce the same movement while generating different contact forces. Physics-based motion imitation resolves this ambiguity through simulation, but relies on fixed-gain proportional-derivative (PD) control. We show that fixed gains impose a trade-off between motion and force tracking, as contact and swing place conflicting demands on joint stiffness and damping. We introduce ImpedanceMimic, a reinforcement-learning policy that modulates per-joint stiffness, damping, a",
@@ -21986,5 +21975,16 @@
     "tier": "media",
     "type": "rss",
     "fetchedAt": "2026-12-29T01:12:26.700Z"
+  },
+  {
+    "title": "PhysCAD: physics-grounded text-to-CAD benchmarking and preference optimization",
+    "url": "https://arxiv.org/abs/2612.35089v2",
+    "desc": "Large language models have enabled Text-to-CAD systems that generate editable parametric models from natural-language descriptions. However, these systems are evaluated mainly in terms of program executability, geometric similarity, or visual plausibility. It therefore remains unclear whether a generated model can enter a simulation workflow and remain structurally reliable under load. We present PhysCAD, a framework in which a single pipeline, comprising program execution, volumetric meshing, and static finite-element analysis, serves as both the evaluation criterion and the source of the tra",
+    "publishedAt": "2026-12-21T16:03:43.000Z",
+    "sourceId": "arxiv_text2cad",
+    "sourceName": "arXiv 关键词订阅：text-to-CAD / CAD 生成",
+    "tier": "community",
+    "type": "json",
+    "fetchedAt": "2026-12-29T13:50:27.535Z"
   }
 ]
