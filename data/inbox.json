@@ -1,16 +1,5 @@
 [
   {
-    "title": "ImpedanceMimic: Learned Impedance as Action Space for Force-Accurate Motion Imitation",
-    "url": "https://arxiv.org/abs/2611.19153",
-    "desc": "arXiv:2611.19153v1 Announce Type: new Abstract: Recovering the forces behind a motion is ill-posed: different controllers can reproduce the same movement while generating different contact forces. Physics-based motion imitation resolves this ambiguity through simulation, but relies on fixed-gain proportional-derivative (PD) control. We show that fixed gains impose a trade-off between motion and force tracking, as contact and swing place conflicting demands on joint stiffness and damping. We introduce ImpedanceMimic, a reinforcement-learning policy that modulates per-joint stiffness, damping, a",
-    "publishedAt": "2026-11-18T05:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-11-18T14:25:50.232Z"
-  },
-  {
     "title": "Distilling Safety Filters for Filter-free Multi-agent RL",
     "url": "https://arxiv.org/abs/2611.19190",
     "desc": "arXiv:2611.19190v1 Announce Type: new Abstract: Reinforcement learning (RL) can teach robot teams to navigate shared spaces, but trial and error causes collisions that real robots cannot afford. Control barrier function (CBF) safety filters prevent these collisions by correcting unsafe actions, yet in a team the filter becomes a centralized optimization whose number of constraints grows quadratically with the team size. We propose an approach that builds the filter's safety into the RL policy and examine how such a system behaves during filter-free deployment. However, the filter that keeps tr",
@@ -21986,5 +21975,16 @@
     "tier": "community",
     "type": "json",
     "fetchedAt": "2026-12-29T13:50:27.535Z"
+  },
+  {
+    "title": "10 robotics funding deals worth more than $1B in 2026",
+    "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
+    "desc": "From Waymo and Zipline to Physical Intelligence and NEURA Robotics, 10 of the year's largest robotics funding deals each exceeded $1 billion. The post 10 robotics funding deals worth more than $1B in 2026 appeared first on The Robot Report .",
+    "publishedAt": "2026-12-29T22:19:22.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-29T22:47:23.918Z"
   }
 ]
