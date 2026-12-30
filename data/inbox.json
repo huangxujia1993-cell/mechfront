@@ -1,16 +1,5 @@
 [
   {
-    "title": "Distilling Safety Filters for Filter-free Multi-agent RL",
-    "url": "https://arxiv.org/abs/2611.19190",
-    "desc": "arXiv:2611.19190v1 Announce Type: new Abstract: Reinforcement learning (RL) can teach robot teams to navigate shared spaces, but trial and error causes collisions that real robots cannot afford. Control barrier function (CBF) safety filters prevent these collisions by correcting unsafe actions, yet in a team the filter becomes a centralized optimization whose number of constraints grows quadratically with the team size. We propose an approach that builds the filter's safety into the RL policy and examine how such a system behaves during filter-free deployment. However, the filter that keeps tr",
-    "publishedAt": "2026-11-18T05:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-11-18T14:25:50.232Z"
-  },
-  {
     "title": "Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations",
     "url": "https://arxiv.org/abs/2611.19196",
     "desc": "arXiv:2611.19196v1 Announce Type: new Abstract: Imitation learning for visuomotor policies typically relies on teleoperated robot demonstrations, which are costly because every episode requires a trained operator controlling a physical robot in real time through teleoperation interfaces and wearable body-tracking hardware. Egocentric glasses capture human demonstrations without a robot or handheld grippers, yet they track only the head and in-view human hands, and directly copying human motion to a robot with different stature, arm reach and hand morphology fails to produce feasible contacts. ",
@@ -21986,5 +21975,16 @@
     "tier": "media",
     "type": "rss",
     "fetchedAt": "2026-12-29T22:47:23.918Z"
+  },
+  {
+    "title": "MATE-CAD: Mechanical Assembly Testing and Evaluation for CAD Generation",
+    "url": "https://arxiv.org/abs/2612.24648v3",
+    "desc": "A generated CAD assembly can look correct yet connect its parts incorrectly or permit the wrong motion. We introduce MATE-CAD (Mechanical Assembly Testing and Evaluation for CAD Generation), a benchmark that evaluates part geometry and mechanical relationships together. We curate 411 complete assemblies and 2,668 two-part assemblies from Fusion 360 Gallery. For each assembly, we derive paired natural and engineering descriptions from rendered views and CAD records to vary the input detail while keeping the reference fixed. Whole-assembly normalization accounts for differences in scale and pose",
+    "publishedAt": "2026-12-15T15:16:06.000Z",
+    "sourceId": "arxiv_text2cad",
+    "sourceName": "arXiv 关键词订阅：text-to-CAD / CAD 生成",
+    "tier": "community",
+    "type": "json",
+    "fetchedAt": "2026-12-30T13:01:36.529Z"
   }
 ]
