@@ -1,16 +1,5 @@
 [
   {
-    "title": "Self-Calibrating Vision-Agent-Action: Deploying Pick-and-Place to New Robot Cells without Demonstrations or Fine-Tuning",
-    "url": "https://arxiv.org/abs/2611.19198",
-    "desc": "arXiv:2611.19198v1 Announce Type: new Abstract: In simulation, Vision-Agent-Action (VAA) performs pick-and-place in robot cells with gripper or base-frame changes without robot demonstrations or fine-tuning. It uses pre-trained vision-language and language models for interpretation, measures the command map and camera geometry from its own motion and fingertips, estimates lens distortion, and plans grasps from measured object depth. A controlled study of eight public LIBERO-fine-tuned vision-language-action models (VLAs) varies robot hardware, camera geometry, appearance, and base frame. Gripp",
-    "publishedAt": "2026-11-18T05:00:00.000Z",
-    "sourceId": "arxiv_ro",
-    "sourceName": "arXiv cs.RO 机器人学新论文",
-    "tier": "community",
-    "type": "rss",
-    "fetchedAt": "2026-11-18T14:25:50.232Z"
-  },
-  {
     "title": "Continuous Lower-Limb Joint-Angle Estimation from sEMG and IMU: The Conditional Value of Cross-Activity and Cross-Subject Data under Update-Matched Controls",
     "url": "https://arxiv.org/abs/2611.19238",
     "desc": "arXiv:2611.19238v1 Announce Type: new Abstract: Intent-driven exoskeleton control needs a continuous, causal estimate of the wearer's joint kinematics and an answer to a second question: whose data should train the estimator for a new user? Borrowing the user's recordings of other activities, or other users' recordings of the same activity, is usually evaluated as \"more data\" versus \"less data,\" which confounds the information a source carries with the optimizer updates it adds and hides negative transfer behind averages. We separate these effects for hip, knee, and ankle angle estimation from",
@@ -21986,5 +21975,16 @@
     "tier": "media",
     "type": "rss",
     "fetchedAt": "2026-12-30T22:52:33.179Z"
+  },
+  {
+    "title": "Is your organization ready for robots?",
+    "url": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+    "desc": "John Healy from Intel joins us this week to highlight the results from Intel's recent Robotics Readiness Gap report. The post Is your organization ready for robots? appeared first on The Robot Report .",
+    "publishedAt": "2026-12-31T21:14:21.000Z",
+    "sourceId": "robot_report",
+    "sourceName": "The Robot Report",
+    "tier": "media",
+    "type": "rss",
+    "fetchedAt": "2026-12-31T22:46:05.614Z"
   }
 ]
